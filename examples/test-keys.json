@@ -1,0 +1,18 @@
+{
+  "format": "certtrace-keys",
+  "version": "0.2",
+  "issuer": {
+    "name": "Example Recycling Co.",
+    "url": "https://check.example.org/"
+  },
+  "keys": [
+    {
+      "kid": "21fe31dfa154a261",
+      "alg": "Ed25519",
+      "public_key": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+      "status": "active",
+      "valid_from": "2026-01-01",
+      "valid_until": null
+    }
+  ]
+}

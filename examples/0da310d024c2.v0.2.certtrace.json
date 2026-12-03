@@ -1,0 +1,26 @@
+{
+  "format": "certtrace-proof",
+  "version": "0.2",
+  "issuer": {
+    "name": "Example Recycling Co.",
+    "url": "https://check.example.org/"
+  },
+  "certificate": {
+    "fingerprint": "0da310d024c252ad51dedd25c1cf6d443087ccea2dda8f3c3c0901731eb039c1",
+    "number": "EX-0001",
+    "issued_on": "2026-12-01",
+    "byte_size": 25
+  },
+  "state": "verified",
+  "timestamp": {
+    "method": "opentimestamps",
+    "status": "pending"
+  },
+  "generated_at": "2026-12-01T15:04:05Z",
+  "signature": {
+    "alg": "Ed25519",
+    "kid": "21fe31dfa154a261",
+    "key_url": "https://check.example.org/.well-known/certtrace-key",
+    "value": "z97tLpQRueawicshPX1jniLw2swFmrDALyXeSHyAP4cErtCfdAN1yfYyUruCiO0BiE4pJXOQteetqYxynTGsDg"
+  }
+}
